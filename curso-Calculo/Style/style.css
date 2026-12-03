@@ -28,9 +28,13 @@ button {
   font: inherit;
 }
 
-/* Degradê do cabeçalho e largura da área principal. */
+/* Foto de fundo do cabeçalho e largura da área principal. */
 header {
-  background: linear-gradient(120deg,#11213a,#203b5a);
+  background-color: #11213a;
+  background-image: linear-gradient(90deg,rgba(17,33,58,.94),rgba(17,33,58,.86) 55%,rgba(32,59,90,.52)),url("../img/foto-farina-calc.png");
+  background-size: 100% 100%,cover;
+  background-position: center,center 25%;
+  background-repeat: no-repeat;
   padding: 24px max(5%,calc((100% - 1100px)/2)) 64px;
 }
 .home-button {
@@ -381,6 +385,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible {
 /* Ajusta o cabeçalho, os botões e a grade para telas estreitas. */
 @media (max-width: 760px) {
   header {
+    background-image: linear-gradient(180deg,rgba(17,33,58,.7),rgba(17,33,58,.96) 58%),url("../img/foto-farina-calc.png");
+    background-size: 100% 100%,100% auto;
+    background-position: center,center top;
     padding: 24px 20px 50px;
   }
   .hero-actions {
