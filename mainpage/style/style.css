@@ -37,6 +37,25 @@ body {
   text-align: center;
 }
 
+.hero-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .75rem;
+  margin-bottom: 14px;
+}
+
+.hero-logo {
+  width: clamp(2.5rem, 6vw, 3.25rem);
+  height: auto;
+  flex: none;
+}
+
+.hero-brand .eyebrow {
+  margin: 0;
+  font-size: clamp(1rem, 3.2vw, 1.5rem);
+}
+
 .eyebrow {
   margin: 0 0 14px;
   color: var(--orange);

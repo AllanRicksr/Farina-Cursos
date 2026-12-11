@@ -89,6 +89,12 @@ h1 {
   text-transform: uppercase
 }
 
+.eyebrow img {
+  width: 2.5rem;
+  height: auto;
+  flex: none;
+}
+
 /* Define cor, tamanho, entrelinha e largura de leitura dos parágrafos. */
 p {
   line-height: 1.7;
