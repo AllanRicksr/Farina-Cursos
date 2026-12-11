@@ -1,57 +1,365 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Em breve, o curso piloto do Professor Farina.">
-    <title>Curso piloto | Professor Farina</title>
-    <link rel="stylesheet" href="style/style.css">
-    <script src="../mainpage/script/contact-widget.js" defer></script>
-    <!-- Meta Pixel: inserir o código-base da Meta aqui quando tiver o ID do Pixel. -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Curso preparatório teórico para Piloto Privado. Prepare-se para as avaliações teóricas da ANAC.">
+  <title>Curso Preparatório para Piloto Privado | Farina Cursos</title>
+  <link rel="icon" href="img/farina-cursos-logo-1.png" type="image/png">
+  <link rel="stylesheet" href="style/style.css">
+  <script src="script/script.js" defer></script>
 </head>
-
 <body>
-    <header class="hero">
-        <p class="eyebrow">Professor Farina • Cursos on-line</p>
-        <h1>Curso piloto <span>vem aí.</span></h1>
-        <p class="hero-description">
-            Estamos preparando uma nova opção de estudo. Em breve, você encontrará aqui
-            mais informações sobre o conteúdo e como participar.
-        </p>
-    </header>
+  <!-- Marca do curso e navegação pelas principais seções da página. -->
+  <header class="topbar">
+    <a class="brand" href="../index.html" aria-label="Farina Cursos - início">
+      <img class="brand-symbol" src="img/farina-cursos-logo-1.png" width="297" height="274" alt="">
+      <span class="brand-name">FARINA <span>CURSOS</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Menu principal">
+      <!-- <button class="nav-cta" type="button" id="about-button" aria-controls="about-title" aria-expanded="false">O CURSO</button> -->
+      <a class="nav-cta" href="#carga-horaria">CARGA HORÁRIA e PROGRAMA</a>
+      <a class="nav-cta" href="#criterios-exame-pp">CRITÉRIOS DE APROVAÇÃO</a>
+      <a class="nav-cta" href="#matricula">MATRICULAR-SE</a>
+    </nav>
+  </header>
 
-    <main>
-        <section class="main-content" aria-labelledby="coming-soon-title">
-            <article class="course-card">
-                <div class="course-card-text">
-                    <p class="course-category">Novidade em breve</p>
-                    <h2 id="coming-soon-title">Estamos preparando tudo</h2>
-                    <p>Volte em breve para conhecer o curso piloto do Professor Farina.</p>
-                    <a class="course-link" href="../index.html">Voltar aos cursos</a>
-                </div>
-            </article>
-        </section>
-    </main>
+  <main>
+    <!-- Apresentação do curso, informações da turma e chamada para matrícula. -->
+    <section class="hero" id="inicio">
+      <p class="hero-cohort-notice">
+        <span>Início da próxima turma</span>
+        <time datetime="2027-01-04">04/01/2027</time>
+        <strong>Apenas 40 vagas presenciais</strong>
+      </p>
+      <div class="hero-content" id="sobre-o-curso">
+        <p class="hero-about-title" id="about-title">SOBRE O CURSO</p>
+        <h1>Prepare-se para ser <span>Piloto Privado</span></h1>
+        <a class="hero-enroll-button" href="#matricula">MATRICULE-SE</a>
+        <button class="hero-subtitle" type="button" id="pilot-path-button" aria-haspopup="dialog" aria-controls="pilot-path-dialog">PILOTO PRIVADO É A PORTA DE ENTRADA PARA SER QUALQUER CLASSE DE PILOTO.</button>
+        <ul class="hero-copy">
+          <li>O curso pode ser presencial ou online. Se optar pelo online, assistirá às aulas simultâneas com o presencial.</li>
+          <li>O horário é de segunda a sexta feira das 19h às 22h30min.</li>
+          <li>Todas as aulas ficarão gravadas, podendo ser acessadas posteriormente para usar como revisão ou em caso de perda de conteúdo.</li>
+          <li><strong class="hero-copy-emphasis">O CURSO É TEÓRICO</strong>, preparatório para a prova aplicada pela ANAC (Agência Nacional de Aviação Civil), conforme calendário divulgado por esse órgão.</li>
+          <li>Está incluso no curso três simulados de todas as disciplinas, com datas a serem divulgadas após o início de cada curso. Cada curso tem duração de 170 horas, além das horas destinadas aos simulados.</li>
+          <li>O material didático é específico e está incluso ao <a class="hero-enroll" href="#matricula">se inscrever no curso</a>.</li>
+        </ul>
+      </div>
+      <div class="hero-credit-area">
+        <small class="hero-photo-credit">IMAGEM MERAMENTE ILUSTRATIVA, encontrada no Google Imagens, pela busca “imagens de aviões de pequeno porte”.</small>
+      </div>
+    </section>
 
-    <details class="contact-widget">
-        <summary aria-label="Contato">
-            <span class="contact-icon" aria-hidden="true"></span>
-        </summary>
-        <div class="contact-panel">
-            <h2>Fale com o professor Farina</h2>
-            <dl>
-                <div>
-                    <dt>WhatsApp</dt>
-                    <dd><a href="https://wa.me/556533583273">(65) 3358-3273</a></dd>
-                </div>
-                <div>
-                    <dt>E-mail</dt>
-                    <dd><a href="mailto:marketing@escoladofarina.com.br">marketing@escoladofarina.com.br</a></dd>
-                </div>
-            </dl>
-        </div>
-    </details>
+    <!-- Resumo das horas-aula previstas para cada disciplina. -->
+    <section class="section course-workload" id="carga-horaria" aria-labelledby="carga-horaria-titulo">
+      <h2 id="carga-horaria-titulo">CARGA HORÁRIA</h2>
+      <table class="topic-table workload-table" aria-labelledby="carga-horaria-titulo" aria-describedby="carga-horaria-nota">
+        <thead>
+          <tr><th scope="col">Disciplina</th><th scope="col">Carga horária<br>(em horas-aula*)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Aerodinâmica e Teoria de voo</td><td>30</td></tr>
+          <tr><td>Conhecimentos Técnicos</td><td>30</td></tr>
+          <tr><td>Meteorologia</td><td>30</td></tr>
+          <tr><td>Regulamentos de Tráfego Aéreo</td><td>32</td></tr>
+          <tr><td>Navegação Visual Estimada</td><td>42</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><th scope="row">Total</th><td>164</td></tr>
+        </tfoot>
+      </table>
+      <p id="carga-horaria-nota">(*) 1 hora-aula tem duração de 50 minutos.</p>
+    </section>
+
+    <!-- Conteúdo programático organizado em painéis expansíveis. -->
+    <section class="section disciplines" id="disciplinas">
+      <div class="section-heading">
+        <p class="eyebrow syllabus-title">CONTEÚDO PROGRAMÁTICO</p>
+        <h2>Conheça o que será ensinado em cada disciplina</h2>
+      </div>
+      <div class="accordion">
+        <details>
+          <summary>01. Teoria de Voo</summary>
+          <div class="details-body">
+            <table class="topic-table">
+              <caption class="eyebrow syllabus-title">CONTEÚDO PROGRAMÁTICO</caption>
+              <thead>
+                <tr><th scope="col">Capítulo</th><th scope="col">Assunto</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1</td><td>Noções preliminares</td></tr>
+                <tr><td>2</td><td>Fluidos e atmosfera</td></tr>
+                <tr><td>3</td><td>Escoamento</td></tr>
+                <tr><td>4</td><td>Geometria do avião</td></tr>
+                <tr><td>5</td><td>Forças aerodinâmicas</td></tr>
+                <tr class="subtopic"><td>5.1</td><td>Generalidades</td></tr>
+                <tr class="subtopic"><td>5.2</td><td>Sustentação</td></tr>
+                <tr class="subtopic"><td>5.3</td><td>Arrasto</td></tr>
+                <tr><td>6</td><td>Dispositivos hipersustentadores</td></tr>
+                <tr><td>7</td><td>Comandos de voo</td></tr>
+                <tr><td>8</td><td>Grupos motopropulsores</td></tr>
+                <tr><td>9</td><td>Voo horizontal</td></tr>
+                <tr><td>10</td><td>Voo planado</td></tr>
+                <tr><td>11</td><td>Voo ascendente</td></tr>
+                <tr><td>12</td><td>Voo em curva</td></tr>
+                <tr><td>13</td><td>Cargas dinâmicas</td></tr>
+                <tr><td>14</td><td>Decolagem e pouso</td></tr>
+                <tr><td>15</td><td>Estabilidade longitudinal</td></tr>
+                <tr><td>16</td><td>Estabilidade lateral</td></tr>
+                <tr><td>17</td><td>Estabilidade direcional</td></tr>
+                <tr><td>18</td><td>Manobras</td></tr>
+                <tr><td>19</td><td>Peso e balanceamento</td></tr>
+                <tr><td>20</td><td>Teoria de voo de alta velocidade</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+        <details>
+          <summary id="conhecimentos-tecnicos">02. Conhecimentos Técnicos</summary>
+          <div class="details-body">
+            <table class="topic-table">
+              <caption class="eyebrow syllabus-title">CONTEÚDO PROGRAMÁTICO</caption>
+              <thead>
+                <tr><th scope="col">Capítulo</th><th scope="col">Assunto</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1</td><td>Aeronaves</td></tr>
+                <tr><td>2</td><td>A estrutura do avião</td></tr>
+                <tr><td>3</td><td>Controles de voo</td></tr>
+                <tr><td>4</td><td>Trem de pouso</td></tr>
+                <tr><td>5</td><td>Sistema hidráulico</td></tr>
+                <tr><td>6</td><td>Motores — generalidades</td></tr>
+                <tr><td>7</td><td>Motores a pistão</td></tr>
+                <tr class="subtopic"><td>7.1</td><td>O motor a quatro tempos</td></tr>
+                <tr class="subtopic"><td>7.2</td><td>O motor a dois tempos</td></tr>
+                <tr><td>8</td><td>Os componentes do motor</td></tr>
+                <tr><td>9</td><td>Performance do motor</td></tr>
+                <tr><td>10</td><td>Operação do motor</td></tr>
+                <tr><td>11</td><td>Sistema de alimentação</td></tr>
+                <tr><td>12</td><td>Carburação e injeção</td></tr>
+                <tr><td>13</td><td>Sistema de combustível</td></tr>
+                <tr><td>14</td><td>Combustíveis</td></tr>
+                <tr><td>15</td><td>Sistema de lubrificação</td></tr>
+                <tr><td>16</td><td>Sistema de resfriamento</td></tr>
+                <tr><td>17</td><td>Sistema elétrico</td></tr>
+                <tr><td>18</td><td>Sistema de ignição</td></tr>
+                <tr><td>19</td><td>Hélices</td></tr>
+                <tr><td>20</td><td>Instrumentos</td></tr>
+                <tr><td>21</td><td>Sistema de proteção contra fogo</td></tr>
+                <tr><td>22</td><td>Outros sistemas</td></tr>
+                <tr><td>23</td><td>Inspeção e manutenção</td></tr>
+                <tr><td>24</td><td>Motores a reação</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+        <details>
+          <summary>03. Meteorologia</summary>
+          <div class="details-body">
+            <table class="topic-table">
+              <caption class="eyebrow syllabus-title">CONTEÚDO PROGRAMÁTICO</caption>
+              <thead>
+                <tr><th scope="col">Capítulo</th><th scope="col">Assunto</th></tr>
+              </thead>
+              <tbody>
+                <tr><td></td><td>Preâmbulo</td></tr>
+                <tr><td>1</td><td>Introdução à meteorologia</td></tr>
+                <tr><td>2</td><td>A Terra e o sistema solar</td></tr>
+                <tr><td>3</td><td>Atmosfera terrestre</td></tr>
+                <tr><td>4</td><td>Calor e temperatura</td></tr>
+                <tr><td>5</td><td>Pressão atmosférica</td></tr>
+                <tr><td>6</td><td>Atmosfera padrão</td></tr>
+                <tr><td>7</td><td>Altimetria</td></tr>
+                <tr><td>8</td><td>Umidade atmosférica</td></tr>
+                <tr><td>9</td><td>Visibilidade, hidro e litometeoro</td></tr>
+                <tr><td>10</td><td>Nuvens e nevoeiro</td></tr>
+                <tr><td>11</td><td>Vento</td></tr>
+                <tr><td>12</td><td>Processo adiabático</td></tr>
+                <tr><td>13</td><td>Massas de ar e frentes</td></tr>
+                <tr><td>14</td><td>Condições MET adversas ao voo</td></tr>
+                <tr><td>15</td><td>Códigos METAR e SPECI</td></tr>
+                <tr><td>16</td><td>Previsões meteorológicas</td></tr>
+                <tr><td>17</td><td>Abreviaturas</td></tr>
+                <tr><td>18</td><td>Questões ANAC</td></tr>
+                <tr><td>19</td><td>Gabarito de testes</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+        <details>
+          <summary>04. Navegação Aérea</summary>
+          <div class="details-body">
+            <table class="topic-table">
+              <caption class="eyebrow syllabus-title">CONTEÚDO PROGRAMÁTICO</caption>
+              <thead>
+                <tr><th scope="col">Capítulo</th><th scope="col">Assunto</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1</td><td>A Navegação Aérea</td></tr>
+                <tr><td>2</td><td>A Terra e seu gradeado</td></tr>
+                <tr><td>3</td><td>Operações angulares</td></tr>
+                <tr><td>4</td><td>Posição, Direção e Distância</td></tr>
+                <tr><td>5</td><td>Ortodromia e Loxodromia</td></tr>
+                <tr><td>6</td><td>Projeções</td></tr>
+                <tr><td>7</td><td>Proa, Rumo e Rota</td></tr>
+                <tr><td>8</td><td>Magnetismo terrestre</td></tr>
+                <tr><td>9</td><td>Pé-de-galinha</td></tr>
+                <tr><td>10</td><td>Instrumentos da aeronave</td></tr>
+                <tr><td>11</td><td>Estudo do Tempo</td></tr>
+                <tr><td>12</td><td>Perfil de subida e descida</td></tr>
+                <tr><td>13</td><td>Regime de cruzeiro</td></tr>
+                <tr><td>14</td><td>Computador de Voo</td></tr>
+                <tr><td>15</td><td>Exercícios no Computador de Voo</td></tr>
+                <tr><td>16</td><td>Provas de Navegação</td></tr>
+                <tr><td>17</td><td>Gabarito das provas</td></tr>
+                <tr><td>18</td><td>Solução da parte prática das provas 16 a 20</td></tr>
+                <tr><td>19</td><td>Introdução à Navegação Rádio</td></tr>
+                <tr><td>20</td><td>Abreviaturas e siglas usadas</td></tr>
+                <tr><td>21</td><td>Cartas Aeronáuticas</td></tr>
+                <tr><td>22</td><td>Cartas WAC para utilizar nas provas</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+        <details>
+          <summary>05. Regulamentos de Tráfego Aéreo</summary>
+          <div class="details-body">
+            <table class="topic-table">
+              <caption class="eyebrow syllabus-title">CONTEÚDO PROGRAMÁTICO</caption>
+              <thead>
+                <tr><th scope="col">Capítulo</th><th scope="col">Assunto</th></tr>
+              </thead>
+              <tbody>
+                <tr><td></td><td>Introdução</td></tr>
+                <tr><td></td><td>Abreviaturas</td></tr>
+                <tr><td></td><td>Definições</td></tr>
+                <tr><td>1</td><td>Organização da Aviação Civil Internacional (OACI)</td></tr>
+                <tr><td>2</td><td>Aeródromos e aeronaves</td></tr>
+                <tr><td>3</td><td>Unidades de medidas, sistema horário e indicadores de localidades, alfabeto fonético</td></tr>
+                <tr><td>4</td><td>Regras do ar</td></tr>
+                <tr><td>5</td><td>Regras de voo visual</td></tr>
+                <tr><td>6</td><td>Serviços de tráfego aéreo</td></tr>
+                <tr><td>7</td><td>Órgãos que prestam o ATS</td></tr>
+                <tr><td>8</td><td>Controle de aeródromo (TWR)</td></tr>
+                <tr><td>9</td><td>Voo VFR especial: VFR diurno e noturno, realizados nos limites da ATZ, CTR ou TMA. Regras especiais</td></tr>
+                <tr><td>10</td><td>Serviço de Informação de Voo de Aeródromo (AFIS) e Serviço de Informação de Voo (FIS)</td></tr>
+                <tr><td>11</td><td>Controle de área e aproximação (ACC e APP)</td></tr>
+                <tr><td>12</td><td>Serviço de alerta</td></tr>
+                <tr><td>13</td><td>Interceptação</td></tr>
+                <tr><td>14</td><td>Emprego do radar nos serviços de tráfego aéreo</td></tr>
+                <tr><td>15</td><td>Serviço de Informação Aeronáutica (AIS)</td></tr>
+                <tr><td>16</td><td>Plano de voo</td></tr>
+                <tr><td>17</td><td>Sinalização</td></tr>
+                <tr><td>18</td><td>Lei de regulamentação do aeronauta</td></tr>
+                <tr><td>19</td><td>Código Brasileiro de Aeronáutica — resumo para pilotos</td></tr>
+                <tr><td>20</td><td>Sistema de Investigação de Acidentes Aeronáuticos (SIPAER)</td></tr>
+                <tr><td>21</td><td>Helicópteros</td></tr>
+                <tr><td>22</td><td>Sistema de Vigilância da Amazônia (SIVAM/CINDACTA 4)</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Requisitos de aprovação no exame teórico de Piloto Privado. -->
+    <section class="section exam-criteria" id="criterios-exame-pp" aria-labelledby="criterios-exame-pp-titulo">
+      <h2 id="criterios-exame-pp-titulo">CRITÉRIOS DE APROVAÇÃO</h2>
+      <p>No exame teórico de Piloto Privado de Avião (PP), são cinco provas de 20 questões cada.</p>
+      <ul>
+        <li><strong>Aprovação direta.</strong> É preciso acertar pelo menos <strong>14 das 20 questões (70%) em cada prova</strong>.</li>
+        <li><strong>Segunda época.</strong> Se ficar abaixo de 70% em uma ou duas provas, o candidato pode refazer somente essas provas, uma única vez, desde que tenha acertado pelo menos <strong>6 de 20 questões (30%) em cada uma</strong>. O prazo para se inscrever é de até 90 dias a partir da data do primeiro exame.</li>
+        <li><strong>Reprovação.</strong> Se ficar abaixo de 70% em três ou mais provas, ou abaixo de 30% em qualquer uma, o candidato terá de se inscrever novamente para o exame completo.</li>
+      </ul>
+      <p>Para saber mais, consultar: <a href="https://pergamum.anac.gov.br/pergamum/vinculos/IS00-003H.pdf" target="_blank" rel="noopener">IS 00-003H da ANAC, item 5.13 e Anexo A</a>.</p>
+    </section>
+
+    <!-- Informações complementares e formas de contato para matrícula. -->
+    <section class="cta-section" id="matricula">
+      <div class="accordion salary-disclosure">
+        <details>
+          <summary>Veja quanto ganha um piloto em suas diferentes funções</summary>
+          <div class="details-body">
+            <h2 id="salarios-pilotos-titulo">Salários de piloto no Brasil em 2026</h2>
+            <p>Segundo a fonte abaixo, a média salarial mensal de pilotos de aeronaves no Brasil em 2026 fica na faixa de R$ 7.300 a R$ 14.000 no regime CLT, com variações por função.</p>
+            <table class="topic-table salary-table" aria-labelledby="salarios-pilotos-titulo">
+              <thead>
+                <tr><th scope="col">Função</th><th scope="col">Faixa salarial mensal</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Instrutor de voo</td><td>R$ 4.500 a R$ 6.000</td></tr>
+                <tr><td>Piloto agrícola</td><td>R$ 5.500 a R$ 8.000</td></tr>
+                <tr><td>Copiloto — regional / cargueiro</td><td>R$ 7.000 a R$ 12.000</td></tr>
+                <tr><td>Copiloto — companhias de grande porte</td><td>R$ 7.000 a R$ 19.000</td></tr>
+                <tr><td>Piloto de helicóptero</td><td>R$ 7.000 a R$ 17.000 ou mais</td></tr>
+                <tr><td>Piloto de ensaios em voo</td><td>R$ 18.000 a R$ 30.000</td></tr>
+                <tr><td>Comandante — linhas domésticas</td><td>R$ 20.000 a R$ 35.000</td></tr>
+                <tr><td>Comandante — linhas internacionais</td><td>R$ 25.000 a R$ 50.000</td></tr>
+              </tbody>
+            </table>
+            <p>Segundo a mesma fonte, os pisos sindicais variam com o tipo e o porte da aeronave. As faixas informadas são de R$ 5.241 a R$ 5.797 para copilotos e de R$ 10.055 a R$ 11.122 para comandantes.</p>
+            <p class="salary-source">Fonte: <a href="https://litoaviationacademy.com.br/quanto-ganha-piloto-de-aviao/" target="_blank" rel="noopener">Lito Aviation Academy</a>. Acesso em 30 de novembro de 2026.</p>
+          </div>
+        </details>
+      </div>
+      <h2>PARA SE MATRICULAR</h2>
+      <p><strong>Faça contato com a nossa equipe de atendentes:</strong></p>
+      <div class="enrollment-actions">
+        <a class="button" href="https://wa.me/556533583273">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="M21.5 11.8a9.5 9.5 0 0 1-14.1 8.3l-4.9 1.3 1.3-4.7a9.5 9.5 0 1 1 17.7-4.9Z"/>
+            <path d="M9 7.8c.4-.2.6 0 .8.4l.8 1.7c.1.3-.1.6-.7 1.2.6 1.3 1.7 2.4 3 3 .6-.7.9-.9 1.2-.7l1.8.8c.3.2.5.4.3.8-.3.7-.9 1.1-1.7 1.1-2.9-.2-6.3-3.6-6.6-6.6 0-.7.4-1.4 1.1-1.7Z" fill="currentColor" stroke="none"/>
+          </svg>
+          <span>WHATSAPP <span class="contact-number">(65) 3358-3273</span></span>
+        </a>
+        <a class="button" href="tel:+556533583273">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="M7.2 3.4 9.5 7c.4.6.3 1.3-.2 1.8l-1.4 1.4a13.5 13.5 0 0 0 5.9 5.9l1.4-1.4c.5-.5 1.2-.6 1.8-.2l3.6 2.3c.6.4.9 1.1.6 1.8-.7 1.7-2.1 2.9-4 2.6C10.4 20.2 3.8 13.6 2.8 6.8c-.3-1.9.9-3.3 2.6-4 .7-.3 1.4 0 1.8.6Z"/>
+          </svg>
+          <span>TELEFONE <span class="contact-number">(65) 3358-3273</span></span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Explica a progressão das licenças de Piloto Privado a Piloto de Linha Aérea. -->
+  <dialog class="pilot-path-dialog" id="pilot-path-dialog" aria-labelledby="pilot-path-title">
+    <div class="pilot-path-actions">
+      <button class="button button-light" id="pilot-path-close" type="button" autofocus>Fechar</button>
+    </div>
+    <h2 id="pilot-path-title">Da licença de Piloto Privado à de Piloto de Linha Aérea</h2>
+    <p>No Brasil, a licença de Piloto Privado (PP) é o ponto de partida na jornada de quem quer pilotar aviões, seja por lazer ou para seguir carreira na aviação.</p>
+
+    <h3>1. PP — Piloto Privado</h3>
+    <p>Na preparação teórica, você estuda Navegação Aérea, Meteorologia, Teoria de Voo, Regulamentos de Tráfego Aéreo e Conhecimentos Técnicos.</p>
+    <p>Além da aprovação no exame teórico da ANAC, para obter a licença você precisa cumprir requisitos como:</p>
+    <ul>
+      <li><strong>Experiência de voo.</strong> Para Piloto Privado de avião, a regra geral é de 40 horas, somando instrução com instrutor e voo solo. O mínimo pode ser de 35 horas se todas forem cumpridas em um curso prático aprovado pela ANAC, concluído com aproveitamento e sem interrupções.</li>
+      <li><strong>Certificado Médico Aeronáutico (CMA).</strong> É necessário ter, no mínimo, um CMA de 2ª classe válido. A avaliação médica verifica a aptidão física e mental, incluindo aspectos como visão e audição.</li>
+      <li><strong>Exame de proficiência.</strong> É a avaliação prática de voo em que você demonstra a capacidade de executar os procedimentos e as manobras exigidos para a licença.</li>
+    </ul>
+    <p>Com a licença e a habilitação correspondente, você pode pilotar em voos não remunerados, dentro dos limites previstos pela ANAC.</p>
+
+    <h3>2. PC — Piloto Comercial</h3>
+    <p>A licença de Piloto Comercial permite trabalhar como piloto e receber remuneração, respeitadas as habilitações exigidas para cada operação.</p>
+    <p>Para obter a licença de PC de avião, você precisa ter a licença de PP de avião e cumprir os requisitos de formação teórica, instrução de voo e exames. A regra geral é acumular 200 horas de voo. O mínimo pode ser de 150 horas se todas forem realizadas em um curso prático de PC de avião aprovado pela ANAC, concluído com aproveitamento e sem interrupções.</p>
+
+    <h3>3. PLA — Piloto de Linha Aérea</h3>
+    <p>A licença de Piloto de Linha Aérea permite atuar como comandante ou copiloto em voos de transporte aéreo público, conforme as habilitações e os requisitos aplicáveis à operação.</p>
+    <p>Para obter a licença de PLA de avião, você precisa ter a licença de PC de avião, ser aprovado no exame teórico e no exame de proficiência, cumprir os requisitos de voo por instrumentos e ter, em regra, pelo menos 1.500 horas de voo.</p>
+
+    <p><strong>Se o seu objetivo é voar por lazer ou começar a formação para uma carreira na aviação, o PP é o primeiro passo desse caminho.</strong></p>
+    <p><small><a href="https://www.anac.gov.br/assuntos/legislacao/legislacao-1/rbha-e-rbac/rbac/rbac-61" target="_blank" rel="noopener">Consulte os requisitos completos no RBAC 61 da ANAC</a>.</small></p>
+  </dialog>
+
+  <!-- Identificação e descrição do curso no rodapé. -->
+  <footer class="footer">
+    <span class="footer-brand">
+      <img class="brand-symbol" src="img/farina-cursos-logo-1.png" width="297" height="274" alt="">
+      FARINA CURSOS
+    </span>
+    <span class="footer-description">Curso preparatório teórico para Piloto Privado</span>
+  </footer>
 </body>
-
 </html>

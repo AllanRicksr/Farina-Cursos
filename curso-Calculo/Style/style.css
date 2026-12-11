@@ -357,6 +357,9 @@ section {
 .cta p {
   margin: 0 auto 25px;
 }
+.cta p.sub {
+  margin-bottom: 12px;
+}
 .cta .btn {
   min-width: 285px;
 }
