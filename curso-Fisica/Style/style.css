@@ -389,6 +389,19 @@ footer {
   border-top: 1px solid #30415e
 }
 
+.footer-brand {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.footer-logo {
+  width: 48px;
+  height: auto;
+  flex: none;
+}
+
 /* Reduz os espaçamentos e coloca os cartões em uma coluna em telas de até 680 px. */
 @media(max-width:680px) {
 

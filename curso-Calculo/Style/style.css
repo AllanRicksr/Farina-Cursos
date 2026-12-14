@@ -385,6 +385,17 @@ footer {
   color: #9aaac1;
   font-size: 14px;
 }
+.footer-brand {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+.footer-logo {
+  width: 48px;
+  height: auto;
+  flex: none;
+}
 a:focus-visible,button:focus-visible,summary:focus-visible {
   outline: 3px solid #fff;
   outline-offset: 4px;
