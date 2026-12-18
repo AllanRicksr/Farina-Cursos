@@ -348,6 +348,23 @@ body {
   }
 }
 
+@media (min-width: 1200px) {
+  .hero,
+  main {
+    width: min(100% - 96px, 1440px);
+  }
+
+  .course-grid {
+    gap: clamp(24px, 2.5vw, 40px);
+  }
+
+  .course-image,
+  .course-placeholder {
+    height: clamp(230px, 18vw, 300px);
+    min-height: clamp(230px, 18vw, 300px);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
